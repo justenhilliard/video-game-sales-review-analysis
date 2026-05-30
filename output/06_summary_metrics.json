@@ -1,0 +1,13 @@
+{
+  "overall_critic_sales_corr": 0.2455234967317913,
+  "overall_user_sales_corr": 0.08724076267046313,
+  "game_count": 17407,
+  "genre_count": 12,
+  "platform_count": 31,
+  "year_min": 1980,
+  "year_max": 2017,
+  "top_critic_genre": "Role-Playing",
+  "top_critic_genre_corr": 0.405773707217752,
+  "top_user_genre": "Fighting",
+  "top_user_genre_corr": 0.25046405459792664
+}
